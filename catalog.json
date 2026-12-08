@@ -1,164 +1,335 @@
 {
-  "schemaVersion": 1,
-  "registry_version": "1.5.1",
-  "updatedAt": "2026-11-19T20:20:00.000Z",
-  "supported_embedding_models": ["intfloat/multilingual-e5-small"],
-  "packs": [
-    {
-      "id": "br.jus.stf.sumulas",
-      "slug": "sumulas-stf",
-      "name": "Súmulas do STF",
-      "summary": "Súmulas do STF (comuns e vinculantes) com enunciado, anotações e link à fonte oficial.",
-      "description": "Pacote unificado com súmulas comuns e vinculantes do STF: enunciado, anotações quando houver e link à fonte oficial. Confirme a vigência no portal do STF. Também disponível em Markdown.",
-      "tags": ["sumulas", "stf", "vinculante", "precedentes"],
-      "version": "0.2.0",
-      "releaseTag": "sumulas-stf-v0.2.0",
-      "assetName": "sumulas-stf-v0.2.0.kongrupack",
-      "sizeBytes": 2201411,
-      "sha256": "bfed3eff54636cdd79a205b9475810321bd0eb837ed713df6d607075fa1d898b",
-      "downloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/sumulas-stf-v0.2.0/sumulas-stf-v0.2.0.kongrupack",
-      "textAssetName": "sumulas-stf-v0.2.0-texto.zip",
-      "textSizeBytes": 338593,
-      "textSha256": "50d75d92bb6c7e6fcfb96b076f168c651b93be7b3d886ca307194e2a29ea9bed",
-      "textDownloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/sumulas-stf-v0.2.0/sumulas-stf-v0.2.0-texto.zip",
-      "publisher": "Kongru",
-      "license": "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
-      "featured": true,
-      "packBuiltAt": "2026-11-19T19:25:43Z",
-      "contentSnapshotAt": "2025-03-05T00:00:00Z",
-      "embedding": { "model": "intfloat/multilingual-e5-small", "dimensions": 384, "normalized": true },
-      "curator": { "id": "kongru-oficial", "name": "Curadoria Oficial Kongru", "verified": true, "badge": "Oficial" },
-      "stats": { "chunks_count": 786, "size_bytes": 2201411 },
-      "provenance": "Texto derivado dos datasets Hugging Face celsowm/sumulas_vinculantes_stf e celsowm/sumulas_stf. Pack unificado v0.2."
-    },
-    {
-      "id": "br.jus.lei.cf-1988",
-      "slug": "cf-1988",
-      "name": "Constituição Federal de 1988",
-      "summary": "Constituição da República Federativa do Brasil (1988), organizada por artigos.",
-      "description": "Texto constitucional organizado por artigos, pronto para baixar em Markdown ou instalar no Kongru. Confirme o texto vigente no Planalto / STF.",
-      "tags": ["constituicao", "cf", "legislacao"],
-      "version": "0.1.0",
-      "releaseTag": "cf-1988-v0.1.0",
-      "assetName": "cf-1988-v0.1.0.kongrupack",
-      "sizeBytes": 797321,
-      "sha256": "076c6135f4973b0850a5fe50f84e0d1fb0ab3e03a7dedc4953be02da28633649",
-      "downloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/cf-1988-v0.1.0/cf-1988-v0.1.0.kongrupack",
-      "textAssetName": "cf-1988-v0.1.0-texto.zip",
-      "textSizeBytes": 121009,
-      "textSha256": "2515ebe3f6c72f713af467cfd6d733ee661550864432d44810f2f740622137be",
-      "textDownloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/cf-1988-v0.1.0/cf-1988-v0.1.0-texto.zip",
-      "publisher": "Kongru",
-      "license": "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
-      "featured": true,
-      "packBuiltAt": "2026-11-19T18:23:35Z",
-      "contentSnapshotAt": "2025-03-04T00:00:00Z",
-      "embedding": { "model": "intfloat/multilingual-e5-small", "dimensions": 384, "normalized": true },
-      "curator": { "id": "kongru-oficial", "name": "Curadoria Oficial Kongru", "verified": true, "badge": "Oficial" },
-      "stats": { "chunks_count": 276, "size_bytes": 797321 },
-      "provenance": "Texto derivado do dataset Hugging Face celsowm/constituicao_br_1988."
-    },
-    {
-      "id": "br.oab.codigo-etica",
-      "slug": "codigo-etica-oab",
-      "name": "Código de Ética e Disciplina da OAB",
-      "summary": "Código de Ética e Disciplina da OAB, organizado por artigos.",
-      "description": "Artigos do Código de Ética e Disciplina da OAB, prontos para o Acervo Kongru ou para uso em Markdown. Confirme a vigência no site da OAB.",
-      "tags": ["oab", "etica", "advocacia"],
-      "version": "0.1.0",
-      "releaseTag": "codigo-etica-oab-v0.1.0",
-      "assetName": "codigo-etica-oab-v0.1.0.kongrupack",
-      "sizeBytes": 154266,
-      "sha256": "207e2e1151e3a36d1ba53ae19591cf582a781b709ce2505554351e47970ae3ae",
-      "downloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/codigo-etica-oab-v0.1.0/codigo-etica-oab-v0.1.0.kongrupack",
-      "textAssetName": "codigo-etica-oab-v0.1.0-texto.zip",
-      "textSizeBytes": 10041,
-      "textSha256": "8c4ee94662fa63797b07b32d98532fb110c37b0f5b7e672c9ece391c9a0d5e3d",
-      "textDownloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/codigo-etica-oab-v0.1.0/codigo-etica-oab-v0.1.0-texto.zip",
-      "publisher": "Kongru",
-      "license": "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
-      "featured": true,
-      "packBuiltAt": "2026-11-19T18:24:02Z",
-      "contentSnapshotAt": "2025-03-07T00:00:00Z",
-      "embedding": { "model": "intfloat/multilingual-e5-small", "dimensions": 384, "normalized": true },
-      "curator": { "id": "kongru-oficial", "name": "Curadoria Oficial Kongru", "verified": true, "badge": "Oficial" },
-      "stats": { "chunks_count": 66, "size_bytes": 154266 },
-      "provenance": "Texto derivado do dataset Hugging Face celsowm/codigo_etica_e_disciplina_oab."
-    },
-    {
-      "id": "br.jus.stj.sumulas",
-      "slug": "sumulas-stj",
-      "name": "Súmulas do STJ",
-      "summary": "Súmulas do Superior Tribunal de Justiça com enunciado e referências legislativas.",
-      "description": "Súmulas do STJ com enunciado e referências legislativas. Confirme a vigência na fonte oficial do STJ. Também disponível em Markdown.",
-      "tags": ["sumulas", "stj", "precedentes"],
-      "version": "0.1.0",
-      "releaseTag": "sumulas-stj-v0.1.0",
-      "assetName": "sumulas-stj-v0.1.0.kongrupack",
-      "sizeBytes": 1607619,
-      "sha256": "2b051e13232ef048afcd3456ae500080f3d6920e00b8d4838fccc2fabb8a8a65",
-      "downloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/sumulas-stj-v0.1.0/sumulas-stj-v0.1.0.kongrupack",
-      "textAssetName": "sumulas-stj-v0.1.0-texto.zip",
-      "textSizeBytes": 73772,
-      "textSha256": "4d65cd28d00535f694b376de35ae1321b9272010c36310e90375d16c61c1359b",
-      "textDownloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/sumulas-stj-v0.1.0/sumulas-stj-v0.1.0-texto.zip",
-      "publisher": "Kongru",
-      "license": "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
-      "featured": true,
-      "packBuiltAt": "2026-11-19T14:12:58Z",
-      "contentSnapshotAt": "2025-03-07T00:00:00Z",
-      "embedding": { "model": "intfloat/multilingual-e5-small", "dimensions": 384, "normalized": true },
-      "curator": { "id": "kongru-oficial", "name": "Curadoria Oficial Kongru", "verified": true, "badge": "Oficial" },
-      "stats": { "chunks_count": 676, "size_bytes": 1607619 },
-      "provenance": "Texto derivado do dataset Hugging Face celsowm/sumulas_stj."
-    },
-    {
-      "id": "br.jus.lei.cdc",
-      "slug": "cdc-lei-8078",
-      "name": "CDC — Código de Defesa do Consumidor",
-      "summary": "Lei 8.078/1990 (CDC), organizada por artigos.",
-      "description": "Código de Defesa do Consumidor organizado por artigos. Confirme o texto vigente no Planalto. Também disponível em Markdown.",
-      "tags": ["cdc", "consumidor", "legislacao"],
-      "version": "0.1.0",
-      "releaseTag": "cdc-lei-8078-v0.1.0",
-      "assetName": "cdc-lei-8078-v0.1.0.kongrupack",
-      "sizeBytes": 312236,
-      "sha256": "1cd858b27518946b5e8f246c8aeff54337ecfd1c9710a98477d995382fc3e01e",
-      "downloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/cdc-lei-8078-v0.1.0/cdc-lei-8078-v0.1.0.kongrupack",
-      "textAssetName": "cdc-lei-8078-v0.1.0-texto.zip",
-      "textSizeBytes": 25242,
-      "textSha256": "68b612262bfcdf5a5c900aa6adc944f5ba5fdd5c22306348fa2e10cf57f4bbf6",
-      "textDownloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/cdc-lei-8078-v0.1.0/cdc-lei-8078-v0.1.0-texto.zip",
-      "publisher": "Kongru",
-      "license": "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
-      "featured": true,
-      "packBuiltAt": "2026-11-19T15:18:09Z",
-      "contentSnapshotAt": "2025-09-30T00:00:00Z",
-      "embedding": { "model": "intfloat/multilingual-e5-small", "dimensions": 384, "normalized": true },
-      "curator": { "id": "kongru-oficial", "name": "Curadoria Oficial Kongru", "verified": true, "badge": "Oficial" },
-      "stats": { "chunks_count": 129, "size_bytes": 312236 },
-      "provenance": "Texto derivado do dataset Hugging Face celsowm/cdc_lei_8078_1990. F2.6 expansão."
-    },
-    {
-      "id": "kongru.demo.hub-f2",
-      "slug": "demo-hub-f2",
-      "name": "Demo Hub F2 — Registry CDN",
-      "summary": "Pacote técnico de teste da Fase 2 (vetores placeholder). Mantido para regressão da CDN.",
-      "description": "Artefacto mínimo com vetores placeholder. Preferir os packs oficiais para uso real.",
-      "tags": ["demo", "f2", "registry"],
-      "version": "0.1.0",
-      "releaseTag": "kongru.demo.hub-f2-v0.1.0",
-      "assetName": "kongru.demo.hub-f2-v0.1.0.kongrupack",
-      "sizeBytes": 1922,
-      "sha256": "ff12984851ce2e8ca64edb4dda38ab39221ce69901e8e9666ad2dfd3e1980740",
-      "downloadUrl": "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/kongru.demo.hub-f2-v0.1.0/kongru.demo.hub-f2-v0.1.0.kongrupack",
-      "publisher": "Kongru",
-      "license": "MIT — demo técnico do registry",
-      "featured": false,
-      "packBuiltAt": "2026-03-19T13:00:00Z",
-      "contentSnapshotAt": "2026-03-19T13:00:00Z",
-      "embedding": { "model": "intfloat/multilingual-e5-small", "dimensions": 384, "normalized": false, "notes": "Vetores placeholder F2-A" },
-      "curator": { "id": "kongru-oficial", "name": "Curadoria Oficial Kongru", "verified": true, "badge": "Oficial" }
-    }
-  ]
+    "schemaVersion":  1,
+    "registry_version":  "1.6.0",
+    "updatedAt":  "2026-12-08T15:01:11.880Z",
+    "supported_embedding_models":  [
+                                       "intfloat/multilingual-e5-small"
+                                   ],
+    "packs":  [
+                  {
+                      "id":  "br.jus.stf.sumulas",
+                      "slug":  "sumulas-stf",
+                      "name":  "Súmulas do STF",
+                      "summary":  "Súmulas do STF (comuns e vinculantes) com enunciado, anotações e link à fonte oficial.",
+                      "description":  "Pacote unificado com súmulas comuns e vinculantes do STF: enunciado, anotações quando houver e link à fonte oficial. Confirme a vigência no portal do STF. Também disponível em Markdown.",
+                      "tags":  [
+                                   "sumulas",
+                                   "stf",
+                                   "vinculante",
+                                   "precedentes"
+                               ],
+                      "version":  "0.2.0",
+                      "releaseTag":  "sumulas-stf-v0.2.0",
+                      "assetName":  "sumulas-stf-v0.2.0.kongrupack",
+                      "sizeBytes":  2201411,
+                      "sha256":  "bfed3eff54636cdd79a205b9475810321bd0eb837ed713df6d607075fa1d898b",
+                      "downloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/sumulas-stf-v0.2.0/sumulas-stf-v0.2.0.kongrupack",
+                      "textAssetName":  "sumulas-stf-v0.2.0-texto.zip",
+                      "textSizeBytes":  338593,
+                      "textSha256":  "50d75d92bb6c7e6fcfb96b076f168c651b93be7b3d886ca307194e2a29ea9bed",
+                      "textDownloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/sumulas-stf-v0.2.0/sumulas-stf-v0.2.0-texto.zip",
+                      "publisher":  "Kongru",
+                      "license":  "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
+                      "featured":  true,
+                      "packBuiltAt":  "2026-11-19T19:25:43Z",
+                      "contentSnapshotAt":  "2025-03-05T00:00:00Z",
+                      "embedding":  {
+                                        "model":  "intfloat/multilingual-e5-small",
+                                        "dimensions":  384,
+                                        "normalized":  true
+                                    },
+                      "curator":  {
+                                      "id":  "kongru-oficial",
+                                      "name":  "Curadoria Oficial Kongru",
+                                      "verified":  true,
+                                      "badge":  "Oficial"
+                                  },
+                      "stats":  {
+                                    "chunks_count":  786,
+                                    "size_bytes":  2201411
+                                },
+                      "provenance":  "Texto derivado dos datasets Hugging Face celsowm/sumulas_vinculantes_stf e celsowm/sumulas_stf. Pack unificado v0.2."
+                  },
+                  {
+                      "id":  "br.jus.lei.cf-1988",
+                      "slug":  "cf-1988",
+                      "name":  "Constituição Federal de 1988",
+                      "summary":  "Constituição da República Federativa do Brasil (1988), organizada por artigos.",
+                      "description":  "Texto constitucional organizado por artigos, pronto para baixar em Markdown ou instalar no Kongru. Confirme o texto vigente no Planalto / STF.",
+                      "tags":  [
+                                   "constituicao",
+                                   "cf",
+                                   "legislacao"
+                               ],
+                      "version":  "0.1.0",
+                      "releaseTag":  "cf-1988-v0.1.0",
+                      "assetName":  "cf-1988-v0.1.0.kongrupack",
+                      "sizeBytes":  797321,
+                      "sha256":  "076c6135f4973b0850a5fe50f84e0d1fb0ab3e03a7dedc4953be02da28633649",
+                      "downloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/cf-1988-v0.1.0/cf-1988-v0.1.0.kongrupack",
+                      "textAssetName":  "cf-1988-v0.1.0-texto.zip",
+                      "textSizeBytes":  121009,
+                      "textSha256":  "2515ebe3f6c72f713af467cfd6d733ee661550864432d44810f2f740622137be",
+                      "textDownloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/cf-1988-v0.1.0/cf-1988-v0.1.0-texto.zip",
+                      "publisher":  "Kongru",
+                      "license":  "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
+                      "featured":  true,
+                      "packBuiltAt":  "2026-11-19T18:23:35Z",
+                      "contentSnapshotAt":  "2025-03-04T00:00:00Z",
+                      "embedding":  {
+                                        "model":  "intfloat/multilingual-e5-small",
+                                        "dimensions":  384,
+                                        "normalized":  true
+                                    },
+                      "curator":  {
+                                      "id":  "kongru-oficial",
+                                      "name":  "Curadoria Oficial Kongru",
+                                      "verified":  true,
+                                      "badge":  "Oficial"
+                                  },
+                      "stats":  {
+                                    "chunks_count":  276,
+                                    "size_bytes":  797321
+                                },
+                      "provenance":  "Texto derivado do dataset Hugging Face celsowm/constituicao_br_1988."
+                  },
+                  {
+                      "id":  "br.oab.codigo-etica",
+                      "slug":  "codigo-etica-oab",
+                      "name":  "Código de Ética e Disciplina da OAB",
+                      "summary":  "Código de Ética e Disciplina da OAB, organizado por artigos.",
+                      "description":  "Artigos do Código de Ética e Disciplina da OAB, prontos para o Acervo Kongru ou para uso em Markdown. Confirme a vigência no site da OAB.",
+                      "tags":  [
+                                   "oab",
+                                   "etica",
+                                   "advocacia"
+                               ],
+                      "version":  "0.1.0",
+                      "releaseTag":  "codigo-etica-oab-v0.1.0",
+                      "assetName":  "codigo-etica-oab-v0.1.0.kongrupack",
+                      "sizeBytes":  154266,
+                      "sha256":  "207e2e1151e3a36d1ba53ae19591cf582a781b709ce2505554351e47970ae3ae",
+                      "downloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/codigo-etica-oab-v0.1.0/codigo-etica-oab-v0.1.0.kongrupack",
+                      "textAssetName":  "codigo-etica-oab-v0.1.0-texto.zip",
+                      "textSizeBytes":  10041,
+                      "textSha256":  "8c4ee94662fa63797b07b32d98532fb110c37b0f5b7e672c9ece391c9a0d5e3d",
+                      "textDownloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/codigo-etica-oab-v0.1.0/codigo-etica-oab-v0.1.0-texto.zip",
+                      "publisher":  "Kongru",
+                      "license":  "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
+                      "featured":  true,
+                      "packBuiltAt":  "2026-11-19T18:24:02Z",
+                      "contentSnapshotAt":  "2025-03-07T00:00:00Z",
+                      "embedding":  {
+                                        "model":  "intfloat/multilingual-e5-small",
+                                        "dimensions":  384,
+                                        "normalized":  true
+                                    },
+                      "curator":  {
+                                      "id":  "kongru-oficial",
+                                      "name":  "Curadoria Oficial Kongru",
+                                      "verified":  true,
+                                      "badge":  "Oficial"
+                                  },
+                      "stats":  {
+                                    "chunks_count":  66,
+                                    "size_bytes":  154266
+                                },
+                      "provenance":  "Texto derivado do dataset Hugging Face celsowm/codigo_etica_e_disciplina_oab."
+                  },
+                  {
+                      "id":  "br.jus.stj.sumulas",
+                      "slug":  "sumulas-stj",
+                      "name":  "Súmulas do STJ",
+                      "summary":  "Súmulas do Superior Tribunal de Justiça com enunciado e referências legislativas.",
+                      "description":  "Súmulas do STJ com enunciado e referências legislativas. Confirme a vigência na fonte oficial do STJ. Também disponível em Markdown.",
+                      "tags":  [
+                                   "sumulas",
+                                   "stj",
+                                   "precedentes"
+                               ],
+                      "version":  "0.1.0",
+                      "releaseTag":  "sumulas-stj-v0.1.0",
+                      "assetName":  "sumulas-stj-v0.1.0.kongrupack",
+                      "sizeBytes":  1607619,
+                      "sha256":  "2b051e13232ef048afcd3456ae500080f3d6920e00b8d4838fccc2fabb8a8a65",
+                      "downloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/sumulas-stj-v0.1.0/sumulas-stj-v0.1.0.kongrupack",
+                      "textAssetName":  "sumulas-stj-v0.1.0-texto.zip",
+                      "textSizeBytes":  73772,
+                      "textSha256":  "4d65cd28d00535f694b376de35ae1321b9272010c36310e90375d16c61c1359b",
+                      "textDownloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/sumulas-stj-v0.1.0/sumulas-stj-v0.1.0-texto.zip",
+                      "publisher":  "Kongru",
+                      "license":  "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
+                      "featured":  true,
+                      "packBuiltAt":  "2026-11-19T14:12:58Z",
+                      "contentSnapshotAt":  "2025-03-07T00:00:00Z",
+                      "embedding":  {
+                                        "model":  "intfloat/multilingual-e5-small",
+                                        "dimensions":  384,
+                                        "normalized":  true
+                                    },
+                      "curator":  {
+                                      "id":  "kongru-oficial",
+                                      "name":  "Curadoria Oficial Kongru",
+                                      "verified":  true,
+                                      "badge":  "Oficial"
+                                  },
+                      "stats":  {
+                                    "chunks_count":  676,
+                                    "size_bytes":  1607619
+                                },
+                      "provenance":  "Texto derivado do dataset Hugging Face celsowm/sumulas_stj."
+                  },
+                  {
+                      "id":  "br.jus.lei.cdc",
+                      "slug":  "cdc-lei-8078",
+                      "name":  "CDC — Código de Defesa do Consumidor",
+                      "summary":  "Lei 8.078/1990 (CDC), organizada por artigos.",
+                      "description":  "Código de Defesa do Consumidor organizado por artigos. Confirme o texto vigente no Planalto. Também disponível em Markdown.",
+                      "tags":  [
+                                   "cdc",
+                                   "consumidor",
+                                   "legislacao"
+                               ],
+                      "version":  "0.1.0",
+                      "releaseTag":  "cdc-lei-8078-v0.1.0",
+                      "assetName":  "cdc-lei-8078-v0.1.0.kongrupack",
+                      "sizeBytes":  312236,
+                      "sha256":  "1cd858b27518946b5e8f246c8aeff54337ecfd1c9710a98477d995382fc3e01e",
+                      "downloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/cdc-lei-8078-v0.1.0/cdc-lei-8078-v0.1.0.kongrupack",
+                      "textAssetName":  "cdc-lei-8078-v0.1.0-texto.zip",
+                      "textSizeBytes":  25242,
+                      "textSha256":  "68b612262bfcdf5a5c900aa6adc944f5ba5fdd5c22306348fa2e10cf57f4bbf6",
+                      "textDownloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/cdc-lei-8078-v0.1.0/cdc-lei-8078-v0.1.0-texto.zip",
+                      "publisher":  "Kongru",
+                      "license":  "Conteúdo de fonte oficial pública; empacotamento MIT Kongru",
+                      "featured":  true,
+                      "packBuiltAt":  "2026-11-19T15:18:09Z",
+                      "contentSnapshotAt":  "2025-09-30T00:00:00Z",
+                      "embedding":  {
+                                        "model":  "intfloat/multilingual-e5-small",
+                                        "dimensions":  384,
+                                        "normalized":  true
+                                    },
+                      "curator":  {
+                                      "id":  "kongru-oficial",
+                                      "name":  "Curadoria Oficial Kongru",
+                                      "verified":  true,
+                                      "badge":  "Oficial"
+                                  },
+                      "stats":  {
+                                    "chunks_count":  129,
+                                    "size_bytes":  312236
+                                },
+                      "provenance":  "Texto derivado do dataset Hugging Face celsowm/cdc_lei_8078_1990. F2.6 expansão."
+                  },
+                  {
+                      "id":  "kongru.demo.hub-f2",
+                      "slug":  "demo-hub-f2",
+                      "name":  "Demo Hub F2 — Registry CDN",
+                      "summary":  "Pacote técnico de teste da Fase 2 (vetores placeholder). Mantido para regressão da CDN.",
+                      "description":  "Artefacto mínimo com vetores placeholder. Preferir os packs oficiais para uso real.",
+                      "tags":  [
+                                   "demo",
+                                   "f2",
+                                   "registry"
+                               ],
+                      "version":  "0.1.0",
+                      "releaseTag":  "kongru.demo.hub-f2-v0.1.0",
+                      "assetName":  "kongru.demo.hub-f2-v0.1.0.kongrupack",
+                      "sizeBytes":  1922,
+                      "sha256":  "ff12984851ce2e8ca64edb4dda38ab39221ce69901e8e9666ad2dfd3e1980740",
+                      "downloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/kongru.demo.hub-f2-v0.1.0/kongru.demo.hub-f2-v0.1.0.kongrupack",
+                      "publisher":  "Kongru",
+                      "license":  "MIT — demo técnico do registry",
+                      "featured":  false,
+                      "packBuiltAt":  "2026-03-19T13:00:00Z",
+                      "contentSnapshotAt":  "2026-03-19T13:00:00Z",
+                      "embedding":  {
+                                        "model":  "intfloat/multilingual-e5-small",
+                                        "dimensions":  384,
+                                        "normalized":  false,
+                                        "notes":  "Vetores placeholder F2-A"
+                                    },
+                      "curator":  {
+                                      "id":  "kongru-oficial",
+                                      "name":  "Curadoria Oficial Kongru",
+                                      "verified":  true,
+                                      "badge":  "Oficial"
+                                  }
+                  }
+              ],
+    "habilidades":  [
+                        {
+                            "id":  "kongru.habilidade.consulta",
+                            "slug":  "kongru-consulta",
+                            "kind":  "skill",
+                            "label":  "Instalavel (SKILL.md)",
+                            "name":  "Kongru Consulta",
+                            "summary":  "A IA responde apenas pelo seu acervo Kongru (conector) ou pelos arquivos .md do Hub anexados. Instala 1 vez e fica ativa no Claude, Gemini e Kongru.",
+                            "description":  "Contrato anti-invencao para consultas juridicas: fonte unica de verdade (acervo Kongru via conector ou arquivos .md do Hub Contexto anexados), ancora obrigatoria (arquivo + pagina/secao), silencio honesto quando a informacao nao estiver no contexto, proibicao de citar leis e jurisprudencia fora do contexto e excecao externa somente com pedido expresso (resposta em duas secoes rotuladas). Modos mcp e markdown com deteccao automatica e override manual.",
+                            "tags":  [
+                                         "consulta",
+                                         "anti-invencao",
+                                         "mcp",
+                                         "markdown"
+                                     ],
+                            "platforms":  [
+                                              "claude",
+                                              "gemini",
+                                              "kongru"
+                                          ],
+                            "version":  "0.1.0",
+                            "releaseTag":  "kongru-consulta-v0.1.0",
+                            "assetName":  "kongru-consulta-v0.1.0-SKILL.md",
+                            "sizeBytes":  4314,
+                            "sha256":  "7E0DB2DE0BF8BFBF76F0F64826E5057ADBA7F8C5EB5A1EA74DFA77814EB07041",
+                            "downloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/kongru-consulta-v0.1.0/kongru-consulta-v0.1.0-SKILL.md",
+                            "publisher":  "Kongru",
+                            "license":  "MIT Kongru",
+                            "featured":  true,
+                            "curator":  {
+                                            "id":  "kongru-oficial",
+                                            "name":  "Curadoria Oficial Kongru",
+                                            "verified":  true,
+                                            "badge":  "Oficial"
+                                        }
+                        }
+                    ],
+    "comandos":  [
+                     {
+                         "id":  "kongru.comando.consulta",
+                         "slug":  "kongru-consulta-prompt",
+                         "kind":  "prompt",
+                         "label":  "Prompt de colar",
+                         "name":  "Kongru Consulta - Prompt",
+                         "summary":  "Prompt unico para colar no campo de texto: nada e instalado. Funciona em qualquer IA - Claude, Gemini, ChatGPT, Codex.",
+                         "description":  "Versao condensada do contrato anti-invencao para colar no inicio da conversa: fonte unica de verdade (arquivos .md do Hub Contexto anexados ou acervo Kongru via conector), ancora obrigatoria, silencio honesto, sem busca externa salvo pedido expresso (resposta em duas secoes rotuladas). Depois de colar, anexe os arquivos .md do Hub ou use com o conector Kongru conectado.",
+                         "tags":  [
+                                      "consulta",
+                                      "anti-invencao",
+                                      "prompt"
+                                  ],
+                         "platforms":  [
+                                           "claude",
+                                           "gemini",
+                                           "chatgpt",
+                                           "codex"
+                                       ],
+                         "version":  "0.1.0",
+                         "releaseTag":  "kongru-consulta-v0.1.0",
+                         "assetName":  "kongru-consulta-v0.1.0-comando.md",
+                         "sizeBytes":  2050,
+                         "sha256":  "EA768CF106D9E018A2130E531EF643E10F5831B71B13811279076A2C8635F875",
+                         "downloadUrl":  "https://github.com/kongru04-tech/hubcontexto-jus/releases/download/kongru-consulta-v0.1.0/kongru-consulta-v0.1.0-comando.md",
+                         "publisher":  "Kongru",
+                         "license":  "MIT Kongru",
+                         "featured":  true,
+                         "curator":  {
+                                         "id":  "kongru-oficial",
+                                         "name":  "Curadoria Oficial Kongru",
+                                         "verified":  true,
+                                         "badge":  "Oficial"
+                                     }
+                     }
+                 ]
 }
