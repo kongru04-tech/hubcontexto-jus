@@ -1,7 +1,7 @@
 {
     "schemaVersion":  1,
     "registry_version":  "1.6.0",
-    "updatedAt":  "2026-12-08T16:14:09.692Z",
+    "updatedAt":  "2026-12-08T16:48:49.933Z",
     "supported_embedding_models":  [
                                        "intfloat/multilingual-e5-small"
                                    ],
@@ -266,7 +266,7 @@
                             "label":  "Instalável (SKILL.md)",
                             "name":  "Kongru Consulta",
                             "summary":  "Ensina a IA a responder apenas pelo seu acervo — sem inventar leis, súmulas ou jurisprudência. Instala uma vez e fica sempre ativa.",
-                            "description":  "Com esta habilidade, a IA usa só os textos que você tem: cita a fonte de cada afirmação e avisa quando algo não está no seu acervo, em vez de inventar. Funciona com o Kongru conectado ou com os arquivos .md que você anexar.",
+                            "description":  "Com esta habilidade, a IA usa só os textos que você tem: cita a fonte de cada afirmação e avisa quando algo não está no seu acervo, em vez de inventar. Funciona com o conector do Kongru ativo ou com os arquivos .md que você anexar.",
                             "tags":  [
                                          "consulta",
                                          "anti-invenção",
@@ -302,7 +302,7 @@
                          "label":  "Prompt de colar",
                          "name":  "Kongru Consulta — Prompt",
                          "summary":  "Um prompt pronto para colar no início da conversa. Nada para instalar.",
-                         "description":  "Cole o comando, anexe os arquivos .md (ou conecte o Kongru) e converse: a IA responde só pelo que você forneceu, com a fonte citada.",
+                         "description":  "Cole o comando, anexe os arquivos .md (ou ative o conector do Kongru) e converse: a IA responde só pelo que você forneceu, com a fonte citada.",
                          "tags":  [
                                       "consulta",
                                       "anti-invenção",
